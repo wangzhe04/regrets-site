@@ -1,0 +1,21 @@
+/* 颜色取自 docs/UX-UI设计.md 12.2 */
+:root{--paper:#F6F4EF;--ink1:#191817;--ink2:#55514B;--ink3:#726D66;--rule:#DFDBD2;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--paper:#151514;--ink1:#F2EFE8;--ink2:#B5B0A7;--ink3:#8F8A82;--rule:#2D2C29}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink1);font:1.0625rem/1.75 "New York","Iowan Old Style",Georgia,"Songti SC","Noto Serif CJK SC",serif;overflow-wrap:break-word}
+:lang(zh-Hans) body{font-family:"Songti SC","Noto Serif CJK SC","Source Han Serif SC",SimSun,serif}
+:lang(ja) body{font-family:"Hiragino Mincho ProN","Noto Serif CJK JP","Yu Mincho",serif}
+:lang(ko) body{font-family:AppleMyungjo,"Noto Serif CJK KR",Batang,serif;word-break:keep-all}
+main{max-width:36rem;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+h1{font-size:1.75rem;line-height:1.35;font-weight:900;margin:1.5rem 0 1rem}
+h3{font-size:1rem;font-weight:700;margin:1.5rem 0 .25rem}
+h2{font-size:1.15rem;font-weight:700;margin:2.25rem 0 .5rem;padding-top:1.25rem;border-top:1px solid var(--rule)}
+p,ul{margin:.6rem 0;color:var(--ink2)}
+ul{padding-left:1.25rem}
+a{color:var(--ink1);text-underline-offset:.25em;text-decoration-thickness:1px}
+nav a{display:inline-block;margin-right:1.25rem;min-height:44px;line-height:44px}
+.meta{color:var(--ink3);font-size:.9rem}
+.langs{list-style:none;padding:0}
+.langs li{border-bottom:1px solid var(--rule);padding:.5rem 0}
+.langs a{display:inline-block;min-height:44px;line-height:44px;margin-right:1.25rem}
